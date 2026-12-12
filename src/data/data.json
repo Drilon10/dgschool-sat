@@ -1,0 +1,28 @@
+{
+    "popularproducts": [
+        {
+            "id": 1,
+            "name": "iPad Pro",
+            "category": "Tablet",
+            "price": "$1000",
+            "image": "https://images.unsplash.com/photo-1623126908029-58cb08a2b272?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+            "description": "Lorem ipsum dolor sit emet, ut labore et dolore magna aliqua"  
+        },
+        {
+            "id": 2,
+            "name": "iPhone 18 Pro",
+            "category": "Phone",
+            "price": "$1200",
+            "image": "https://images.unsplash.com/photo-1726587912121-ea21fcc57ff8?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+            "description": "Lorem ipsum dolor sit emet, ut labore et dolore magna aliqua"  
+        },
+        {
+            "id": 3,
+            "name": "Samsung S24 Utra Pro",
+            "category": "Phone",
+            "price": "$800",
+            "image": "https://images.unsplash.com/photo-1738830234395-a351829a1c7b?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+            "description": "Lorem ipsum dolor sit emet, ut labore et dolore magna aliqua"  
+        }
+]
+}
