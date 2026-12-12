@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { Ionicons } from '@react-native-vector-icons/ionicons';
@@ -6,6 +5,7 @@ import { Ionicons } from '@react-native-vector-icons/ionicons';
 import {
   HomeStackNavigator,
   AboutStackNavigator,
+  IosStackNavigator
 } from './StackNavigator';
 
 const Tab = createBottomTabNavigator();
@@ -53,6 +53,25 @@ export default function BottomTabNavigator() {
                 focused
                   ? 'information-circle'
                   : 'information-circle-outline'
+              }
+              size={size}
+              color={color}
+            />
+          ),
+        }}
+      />
+
+      <Tab.Screen
+        name="IosTab"
+        component={IosStackNavigator}
+        options={{
+          tabBarLabel: 'iOS',
+          tabBarIcon: ({ color, size, focused }) => (
+            <Ionicons
+              name={
+                focused
+                  ? 'logo-apple'
+                  : 'logo-apple'
               }
               size={size}
               color={color}

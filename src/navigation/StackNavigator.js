@@ -3,6 +3,7 @@ import React from 'react'
 import { createNativeStackNavigator } from '@react-navigation/native-stack'
 import Home from '../screens/Home';
 import About from '../screens/About';
+import Ios from '../screens/Ios';
 
 const Stack = createNativeStackNavigator();
 
@@ -32,6 +33,16 @@ export function AboutStackNavigator() {
         screenOptions={screenOptions}
     >
         <Stack.Screen name='About' component={About}></Stack.Screen>
+    </Stack.Navigator>
+  )
+}
+
+export function IosStackNavigator() {
+  return (
+    <Stack.Navigator
+        screenOptions={screenOptions}
+    >
+        <Stack.Screen name='iOS' component={Ios}></Stack.Screen>
     </Stack.Navigator>
   )
 }
